@@ -1,0 +1,47 @@
+<!-- File: login.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - Women Safety App</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    input{
+        background-color: rgb(249, 204, 211);
+        padding: 10px;
+        text-align: center;
+        border-radius: 10px;
+    }
+    button{
+         padding: 10px;
+        background-color: pink;
+        border-radius: 10px;
+        margin: 10px;
+        width: 200px;
+        color: rgb(23, 19, 19);
+    }
+     .container{
+      background-image: url("images/colo.jpeg");
+    background-size: cover; /* optional: scale properly */
+    background-repeat: no-repeat;
+
+    }
+</style>
+</head>
+<body>
+  <h1 style="text-align: center; font-style: oblique;">Women Safety App</h1>
+  <div class="container">
+    <div><h2 style="color: rgb(5, 11, 23);font-style: oblique;"><b>User Login</b></h2></div>
+    <form action="LoginServlet" method="post">
+      <label for="username"><b>Username:</b></label>
+      <input type="text" id="username" name="username" required>
+
+      <label for="password"><b>Password:</b></label>
+      <input type="password" id="password" name="password" required><br><br>
+
+      <button type="submit">Login</button>
+    </form>
+    <p style="color: black;">New user? <a style="color: blue;" href="register.html">Register here</a></p>
+  </div>
+</body>
+</html>
